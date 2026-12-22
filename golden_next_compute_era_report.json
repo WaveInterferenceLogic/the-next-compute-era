@@ -1,0 +1,79 @@
+{
+  "manuscript": "The Next Compute Era: Convergent Geometric Ceilings and the Rise of Post-Cryogenic Hardware",
+  "release_date": "2026-12-22",
+  "group_and_tensor_proofs": {
+    "SO3_quadrupole_rank_TM": 5,
+    "C3_order": 3,
+    "D4h_order": 16,
+    "C3_not_subgroup_of_D4h_or_C4v": true,
+    "delta_phi_2D": "10/3",
+    "Phi_geo_3D": "5/3",
+    "classical_tripod_omega": "9/4"
+  },
+  "constitutive_closure": {
+    "T_A_exact_fraction": "14535/2657",
+    "T_A": 5.4704554008,
+    "Delta_T": 0.4704554008,
+    "Gamma_T": 0.0449317038,
+    "R_T": 0.002018858007,
+    "chi_0_unclosed": 0.0940910802
+  },
+  "entanglement_ceilings": {
+    "nominal_constitutive": {
+      "dtau_qubit": 0.001,
+      "N_qubit_limit": 470.4554,
+      "breach_qubit_node": 471,
+      "dtau_qutrit": 0.0006,
+      "N_qutrit_limit": 784.0923,
+      "breach_qutrit_node": 785
+    },
+    "exact_parity_bisected_fresnel_RT_over_2": {
+      "dtau_half_RT": 0.001009429,
+      "N_qubit_fresnel": 466.06,
+      "N_qutrit_fresnel": 776.77
+    }
+  },
+  "cryogenic_velocity_compression_m_s": {
+    "room_293p6K": 2200.0,
+    "LN2_77p0K": 1126.65,
+    "LH2_20p0K": 574.2,
+    "LHe_4p2K": 263.13,
+    "dilution_15mK": 15.72
+  },
+  "empirical_benchmarks_2026": {
+    "muonium_expulsion_zhang_2026": {
+      "v_kymo_printed_m_s": 2178.92,
+      "v_kymo_unrounded_m_s": 2178.93,
+      "v_observed_m_s": 2180.0,
+      "sigma_offset": -0.0083
+    },
+    "quantum_galileo_dobkowski_2026": {
+      "a_kymo_m_s2": 0.221328,
+      "a_observed_m_s2": 0.221,
+      "a_uncertainty_m_s2": 0.005,
+      "sigma_offset": 0.0657,
+      "multi_species_falsification_targets": {
+        "Rb87_F2_mF1_calibration": {
+          "zeeman_m_s2": 0.221,
+          "amst_m_s2": 0.2213
+        },
+        "Rb87_F2_mF0_clock_state": {
+          "zeeman_m_s2": 0.0,
+          "amst_m_s2": 0.2213
+        },
+        "K39_F2_mF1": {
+          "zeeman_m_s2": 0.4929,
+          "amst_m_s2": 0.2213
+        },
+        "Cs133_F4_mF1": {
+          "zeeman_m_s2": 0.0723,
+          "amst_m_s2": 0.2213
+        }
+      }
+    }
+  },
+  "solid_state_slipstream": {
+    "Ge_T0_fs": 14.27,
+    "Ge_T_trans_fs": 23.78
+  }
+}
